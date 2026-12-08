@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meow · 二次元人物转真人"
+  short_description: "从角色描述、真人定脸与多视图设定表，到服装还原、摄影成片和逐轮修正"
+  default_prompt: "使用 $meow-anime-to-real，将这个二次元角色从真人定脸、角色设定表做到服装还原的摄影成片，并复用我已有的参考。"

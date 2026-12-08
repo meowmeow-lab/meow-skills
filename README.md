@@ -5,7 +5,6 @@
 | Skill | 用途 |
 | --- | --- |
 | [meow-cover](skills/meow-cover) | 用人物图、截图和标题生成品牌封面，支持小红书、抖音、视频号和 B 站。 |
-| [code-cat-web](skills/code-cat-web) | 从页面设计和 React 实现到浏览器验收的网站开发流程。 |
 | [meow-delegate](skills/meow-delegate) | 通过本机 Agent CLI 派发任务，保留回执并复核结果。 |
 | [meow-xianyu-deal-hunter](skills/meow-xianyu-deal-hunter) | 检查闲鱼商品、卖家和交易凭证。 |
 

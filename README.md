@@ -1,5 +1,23 @@
 # meow-skills
 
+喵喵把日常创作、网站开发和个人工作流整理成可复用的 Agent Skills。
+
+| Skill | 用途 |
+| --- | --- |
+| [meow-cover](skills/meow-cover) | 用人物图、截图和标题生成品牌封面，支持小红书、抖音、视频号和 B 站。 |
+| [code-cat-web](skills/code-cat-web) | 从页面设计和 React 实现到浏览器验收的网站开发流程。 |
+| [meow-delegate](skills/meow-delegate) | 通过本机 Agent CLI 派发任务，保留回执并复核结果。 |
+| [meow-xianyu-deal-hunter](skills/meow-xianyu-deal-hunter) | 检查闲鱼商品、卖家和交易凭证。 |
+
+每个 Skill 在 `skills/<技能名>/` 下有自己的 `SKILL.md`。用 [Skills CLI](https://github.com/vercel-labs/skills) 选择要安装的 Skill。
+
+```bash
+npx skills add meowmeow-lab/meow-skills --list
+npx skills add meowmeow-lab/meow-skills --skill meow-cover -a codex
+```
+
+Claude Code 可以使用 `-a claude-code`。手动安装时，将整个技能文件夹复制进项目的 `.agents/skills/`（Codex）或 `.claude/skills/`（Claude Code）。
+
 ## 闲鱼淘货
 
 刷闲鱼时，同一个「前男友送的」能出现在好几个商品里，点进去连图都一样。我把自己接下来会查的东西写成了一个 Skill。发一条商品链接给 Agent，它会帮你看卖家像不像在出个人闲置、商品有哪些凭证、下单前还要问什么。
@@ -38,7 +56,7 @@ cp -r skills/meow-xianyu-deal-hunter ~/.claude/skills/
 想先试离线脚本的话，在仓库根目录运行下面这条命令。用 Python 3 即可。
 
 ```bash
-python skills/meow-xianyu-deal-hunter/scripts/dealfilter.py examples/listings.json
+python -X utf8 skills/meow-xianyu-deal-hunter/scripts/dealfilter.py examples/listings.json
 ```
 
-[MIT License](LICENSE)
+[MIT License](LICENSE) · [meow-cover 品牌插画说明](skills/meow-cover/ASSETS.md)

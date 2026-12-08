@@ -1,0 +1,456 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "palette": {
+    "paper": "#F3E3DF",
+    "ink": "#472D2A",
+    "accent": "#7A4646",
+    "line": "#BE948D",
+    "mat": "#FFF4EA",
+    "edge": "#CEAAA2"
+  },
+  "images": {
+    "mascot": "../assets/mascot.png",
+    "staff": "../assets/staff.png"
+  },
+  "variants": {
+    "3x4": {
+      "size": [
+        1080,
+        1440
+      ],
+      "background": "paper",
+      "layers": [
+        {
+          "kind": "rect",
+          "box": [
+            69,
+            69,
+            940,
+            3
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            69,
+            1368,
+            940,
+            3
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "text",
+          "field": "ai",
+          "box": [
+            73,
+            111,
+            178,
+            176
+          ],
+          "font": "display",
+          "color": "accent",
+          "min_size": 36,
+          "max_size": 159
+        },
+        {
+          "kind": "text",
+          "field": "era",
+          "box": [
+            264,
+            141,
+            715,
+            147
+          ],
+          "font": "title",
+          "color": "accent",
+          "min_size": 36,
+          "max_size": 130
+        },
+        {
+          "kind": "text",
+          "field": "poster_title",
+          "box": [
+            68,
+            307,
+            925,
+            441
+          ],
+          "font": "title",
+          "color": "ink",
+          "min_size": 36,
+          "max_size": 179
+        },
+        {
+          "kind": "image",
+          "field": "staff",
+          "box": [
+            74,
+            739,
+            924,
+            97
+          ],
+          "fit": "contain"
+        },
+        {
+          "kind": "text",
+          "field": "context",
+          "box": [
+            76,
+            835,
+            921,
+            63
+          ],
+          "font": "title",
+          "color": "accent",
+          "min_size": 36,
+          "max_size": 50
+        },
+        {
+          "kind": "rect",
+          "box": [
+            75,
+            1005,
+            540,
+            348
+          ],
+          "color": "mat"
+        },
+        {
+          "kind": "image",
+          "field": "article",
+          "box": [
+            87,
+            1016,
+            517,
+            326
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right"
+        },
+        {
+          "kind": "image",
+          "field": "portrait",
+          "box": [
+            606,
+            883,
+            412,
+            481
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 8
+        },
+        {
+          "kind": "image",
+          "field": "mascot",
+          "box": [
+            802,
+            84,
+            171,
+            210
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        }
+      ]
+    },
+    "4x3": {
+      "size": [
+        1440,
+        1080
+      ],
+      "background": "paper",
+      "layers": [
+        {
+          "kind": "rect",
+          "box": [
+            56,
+            45,
+            1328,
+            3
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            56,
+            1030,
+            1328,
+            3
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "text",
+          "field": "ai",
+          "box": [
+            69,
+            83,
+            152,
+            131
+          ],
+          "color": "accent",
+          "font": "display",
+          "min_size": 30,
+          "max_size": 131
+        },
+        {
+          "kind": "text",
+          "field": "era",
+          "box": [
+            232,
+            102,
+            587,
+            117
+          ],
+          "color": "accent",
+          "font": "title",
+          "min_size": 30,
+          "max_size": 100
+        },
+        {
+          "kind": "text",
+          "field": "poster_title",
+          "box": [
+            65,
+            228,
+            930,
+            365
+          ],
+          "color": "ink",
+          "font": "title",
+          "min_size": 30,
+          "max_size": 144
+        },
+        {
+          "kind": "image",
+          "field": "staff",
+          "box": [
+            70,
+            539,
+            733,
+            78
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        },
+        {
+          "kind": "text",
+          "field": "context",
+          "box": [
+            71,
+            620,
+            820,
+            51
+          ],
+          "color": "accent",
+          "font": "title",
+          "min_size": 30,
+          "max_size": 42
+        },
+        {
+          "kind": "rect",
+          "box": [
+            70,
+            671,
+            551,
+            344
+          ],
+          "color": "mat"
+        },
+        {
+          "kind": "image",
+          "field": "article",
+          "box": [
+            79,
+            674,
+            531,
+            332
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        },
+        {
+          "kind": "image",
+          "field": "portrait",
+          "box": [
+            783,
+            418,
+            591,
+            605
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 9
+        },
+        {
+          "kind": "image",
+          "field": "mascot",
+          "box": [
+            1151,
+            80,
+            201,
+            254
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        }
+      ]
+    },
+    "16x9": {
+      "size": [
+        1280,
+        720
+      ],
+      "background": "paper",
+      "layers": [
+        {
+          "kind": "rect",
+          "box": [
+            42,
+            31,
+            1196,
+            3
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            42,
+            681,
+            1196,
+            3
+          ],
+          "color": "ink"
+        },
+        {
+          "kind": "text",
+          "field": "ai",
+          "box": [
+            52,
+            65,
+            119,
+            100
+          ],
+          "color": "accent",
+          "font": "display",
+          "min_size": 30,
+          "max_size": 102
+        },
+        {
+          "kind": "text",
+          "field": "era",
+          "box": [
+            174,
+            83,
+            410,
+            84
+          ],
+          "color": "accent",
+          "font": "title",
+          "min_size": 30,
+          "max_size": 79
+        },
+        {
+          "kind": "text",
+          "field": "poster_title",
+          "box": [
+            52,
+            196,
+            685,
+            291
+          ],
+          "color": "ink",
+          "font": "title",
+          "min_size": 30,
+          "max_size": 107
+        },
+        {
+          "kind": "image",
+          "field": "staff",
+          "box": [
+            52,
+            500,
+            557,
+            59
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        },
+        {
+          "kind": "text",
+          "field": "context",
+          "box": [
+            53,
+            573,
+            547,
+            70
+          ],
+          "color": "accent",
+          "font": "title",
+          "min_size": 30,
+          "max_size": 38
+        },
+        {
+          "kind": "rect",
+          "box": [
+            626,
+            474,
+            294,
+            187
+          ],
+          "color": "mat"
+        },
+        {
+          "kind": "image",
+          "field": "article",
+          "box": [
+            634,
+            481,
+            278,
+            174
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        },
+        {
+          "kind": "image",
+          "field": "portrait",
+          "box": [
+            918,
+            264,
+            319,
+            406
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 7
+        },
+        {
+          "kind": "image",
+          "field": "mascot",
+          "box": [
+            1083,
+            46,
+            151,
+            189
+          ],
+          "fit": "contain",
+          "anchor": "bottom-right",
+          "white_outline_px": 0
+        }
+      ]
+    }
+  }
+}

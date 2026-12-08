@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码喵 · 网站开发"
+  short_description: "按需协同视觉设计、React 全栈实现、数据库与安全检查及浏览器验收"
+  default_prompt: "使用 $code-cat-web 帮我开发或改进网站，结合现有项目完成实现和浏览器验证。"

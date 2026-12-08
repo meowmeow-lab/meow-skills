@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "status": "proof",
+  "palette": {"paper": "#efefef", "ink": "#171717", "guide": "#dedede"},
+  "variants": {
+    "3x4": {"size": [960, 1280], "background": "paper", "layers": [
+      {"kind": "image", "field": "frame", "box": [56, 570, 620, 445], "fit": "contain"},
+      {"kind": "rect", "box": [520, 670, 440, 610], "color": "guide"},
+      {"kind": "image", "field": "portrait", "box": [520, 670, 440, 610], "fit": "contain", "anchor": "bottom-right"},
+      {"kind": "text", "field": "title", "font": "title", "box": [55, 85, 850, 280], "color": "ink", "min_size": 46, "max_size": 116},
+      {"kind": "text", "field": "edition", "font": "display", "box": [56, 395, 838, 105], "color": "ink", "min_size": 35, "max_size": 72}
+    ]},
+    "4x3": {"size": [1280, 960], "background": "paper", "layers": [
+      {"kind": "image", "field": "frame", "box": [56, 535, 740, 350], "fit": "contain"},
+      {"kind": "rect", "box": [800, 380, 480, 580], "color": "guide"},
+      {"kind": "image", "field": "portrait", "box": [800, 380, 480, 580], "fit": "contain", "anchor": "bottom-right"},
+      {"kind": "text", "field": "title", "font": "title", "box": [55, 120, 740, 280], "color": "ink", "min_size": 46, "max_size": 116},
+      {"kind": "text", "field": "edition", "font": "display", "box": [56, 430, 720, 94], "color": "ink", "min_size": 35, "max_size": 72}
+    ]},
+    "16x9": {"size": [1280, 720], "background": "paper", "layers": [
+      {"kind": "image", "field": "frame", "box": [56, 515, 780, 150], "fit": "contain"},
+      {"kind": "rect", "box": [876, 210, 404, 510], "color": "guide"},
+      {"kind": "image", "field": "portrait", "box": [876, 210, 404, 510], "fit": "contain", "anchor": "bottom-right"},
+      {"kind": "text", "field": "title", "font": "title", "box": [55, 100, 780, 265], "color": "ink", "min_size": 46, "max_size": 116},
+      {"kind": "text", "field": "edition", "font": "display", "box": [56, 410, 730, 99], "color": "ink", "min_size": 35, "max_size": 72}
+    ]}
+  }
+}

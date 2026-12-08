@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to config.json and fill in only the preferences you want to keep locally.",
+  "watch": [],
+  "brands_only": {},
+  "condition_floor": "",
+  "require_evidence": true,
+  "skip_regions": [],
+  "max_items_per_report": 5,
+  "max_pages_per_pass": 3,
+  "page_gap_ms": 2000
+}

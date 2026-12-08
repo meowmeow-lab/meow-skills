@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# skill runtime state: user config and recommendation history
+skills/meow-xianyu-deal-hunter/config.json
+skills/meow-xianyu-deal-hunter/.state/
+
+# never commit session material
+cookies.txt
+*.har
+*.cookie
+.env
+.env.*
+
+# local harvest dumps (may contain other people's personal data)
+*.raw.json
+listings-*.json
+!examples/listings.json
+.DS_Store
+Thumbs.db

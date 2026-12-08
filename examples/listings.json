@@ -1,0 +1,92 @@
+[
+  {
+    "id": "9990000000001",
+    "title": "Chanel 香奈儿五色眼影 warm 仅试色",
+    "price": 420,
+    "region": "上海",
+    "text": "仅试色一次，压盘完整。购于天猫官旗，订单截图可发，批号 72A1 实拍。个人闲置，家里东西多随手出。",
+    "condition": "swatched",
+    "evidence": "T3",
+    "seller_type": "personal"
+  },
+  {
+    "id": "9990000000002",
+    "title": "Chanel 五色眼影 warm 全新未拆封 送礼剩的",
+    "price": 380,
+    "region": "杭州",
+    "text": "全新未拆封，朋友送的，用不上转。图片借用官网，实拍私聊。",
+    "condition": "sealed",
+    "evidence": "none",
+    "seller_type": "unknown"
+  },
+  {
+    "id": "9990000000003",
+    "title": "Chanel warm 眼影 9成新 走验货宝",
+    "price": 360,
+    "region": "广州",
+    "text": "用过几次，压盘完好。支持先验后买，验货中心可查。",
+    "condition": "95",
+    "evidence": "T1",
+    "seller_type": "personal"
+  },
+  {
+    "id": "9990000000004",
+    "title": "Tom Ford 眼影 20 Disco Dust 低价出",
+    "price": 260,
+    "region": "成都",
+    "text": "专柜小票丢了，朋友送的，我要出国了急出。",
+    "condition": "used",
+    "evidence": "none",
+    "seller_type": "unknown"
+  },
+  {
+    "id": "9990000000005",
+    "title": "花枝晓 腮红 雪霜珍珠 全新",
+    "price": 35,
+    "region": "南京",
+    "text": "全新带盒，浮雕外壳完整。",
+    "condition": "sealed",
+    "evidence": "none",
+    "seller_type": "unknown"
+  },
+  {
+    "id": "9990000000006",
+    "title": "Urban Decay 单色眼影 Space Cowboy 全新",
+    "price": 45,
+    "region": "深圳",
+    "text": "全新未拆，效期 2027.10。天猫官旗订单在，可发截图。",
+    "condition": "sealed",
+    "evidence": "T3",
+    "seller_type": "personal"
+  },
+  {
+    "id": "9990000000007",
+    "title": "Canmake 眼线笔 出租 免押",
+    "price": 20,
+    "region": "北京",
+    "text": "日租 5 元，押金 30，租期三天起。",
+    "condition": "unknown",
+    "evidence": "none",
+    "seller_type": "unknown"
+  },
+  {
+    "id": "9990000000008",
+    "title": "小CK 链条包 9成新 专柜购买记录",
+    "price": 280,
+    "region": "武汉",
+    "text": "9成新，四角轻微磨损，专柜购买记录在，可发截图。",
+    "condition": "95",
+    "evidence": "T3",
+    "seller_type": "personal"
+  },
+  {
+    "id": "9990000000009",
+    "title": "Chanel 腮红 330 铁皮",
+    "price": 150,
+    "region": "西安",
+    "text": "已经见底了，介意勿拍。可走验货宝。",
+    "condition": "bad",
+    "evidence": "claim_only",
+    "seller_type": "unknown"
+  }
+]

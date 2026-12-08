@@ -1,0 +1,43 @@
+9 listings -> PASS 3 / REVIEW 0 / DROP 6
+
+[PASS] ¥45 Urban Decay 单色眼影 Space Cowboy 全新
+       condition=sealed evidence=T3 red_flags=0
+       https://www.goofish.com/item?id=9990000000006
+
+[PASS] ¥360 Chanel warm 眼影 9成新 走验货宝
+       condition=95 evidence=T1 red_flags=0
+       https://www.goofish.com/item?id=9990000000003
+
+[PASS] ¥420 Chanel 香奈儿五色眼影 warm 仅试色
+       condition=swatched evidence=T3 red_flags=0
+       https://www.goofish.com/item?id=9990000000001
+
+[DROP] ¥20 Canmake 眼线笔 出租 免押
+       condition=unknown evidence=none red_flags=0
+       block: noise:rental(出租,免押,押金,租期,日租); block: gate:unknown_condition
+       https://www.goofish.com/item?id=9990000000007
+
+[DROP] ¥35 花枝晓 腮红 雪霜珍珠 全新
+       condition=sealed evidence=none red_flags=0
+       block: noise:counterfeit(花枝晓); block: gate:new_needs_proof
+       https://www.goofish.com/item?id=9990000000005
+
+[DROP] ¥150 Chanel 腮红 330 铁皮
+       condition=bad evidence=claim_only red_flags=0
+       block: condition:below_gate; block: evidence:description_claim_only
+       https://www.goofish.com/item?id=9990000000009
+
+[DROP] ¥260 Tom Ford 眼影 20 Disco Dust 低价出
+       condition=used evidence=T3 red_flags=3
+       block: red_flags:3(出国,朋友送的,小票丢了); block: gate:used_needs_inspection
+       https://www.goofish.com/item?id=9990000000004
+
+[DROP] ¥280 小CK 链条包 9成新 专柜购买记录
+       condition=95 evidence=T3 red_flags=0
+       block: gate:used_needs_inspection
+       https://www.goofish.com/item?id=9990000000008
+
+[DROP] ¥380 Chanel 五色眼影 warm 全新未拆封 送礼剩的
+       condition=sealed evidence=none red_flags=1
+       block: gate:new_needs_proof; note: red_flag:1(朋友送的) needs proof
+       https://www.goofish.com/item?id=9990000000002

@@ -4,6 +4,30 @@
 
 做星宫莓的极光之吻时，我碰到的问题很具体：真人脸已经定好了，衣服却混进了另一套造型的红格纹；拉成全身后要修手，放大裙子还得重新核对层次。这套 Skill 把参考图分工、身份复用和逐轮修正写了下来。
 
+## 动漫参考与生成图
+
+### 星宫莓 · 极光之吻
+
+| 动漫服装参考 | AI 真人化 v2 |
+| --- | --- |
+| ![极光之吻动漫服装参考](../../examples/anime-to-real/ichigo-aurora-anime.jpg) | ![极光之吻AI真人化v2](../../examples/anime-to-real/ichigo-aurora-v2-generated.png) |
+
+### 星宫莓 · 校服换装
+
+| 动漫校服参考 | 同一角色的 AI 换装图 |
+| --- | --- |
+| ![星宫莓动漫校服参考](../../examples/anime-to-real/ichigo-school-anime.jpg) | ![星宫莓AI真人校服图](../../examples/anime-to-real/ichigo-school-generated.png) |
+
+### 美月 · 真人角色设定表
+
+| 动漫角色参考 | AI 真人设定表 |
+| --- | --- |
+| ![美月动漫角色参考](../../examples/anime-to-real/mizuki-stage-anime.webp) | ![美月AI真人角色设定表](../../examples/anime-to-real/mizuki-clean-sheet-generated.png) |
+
+美月这组展示角色特征向真人设定表的转换，参考衣着按后续需求简化，并非同一套舞台服的逐件复刻。以上都是项目已有输出，保留其实际状态，不代表所有服装和手部细节已经修正完成。
+
+[完整图片与近景、设定表、v1 / v2 过程](../../examples/anime-to-real/README.md) · [图片来源与使用说明](../../examples/anime-to-real/ASSETS.md)
+
 ## 一次成片任务怎么交给它
 
 先上传图片，再发这段需求。编号对应实际上传顺序：
@@ -88,6 +112,6 @@ Claude Code 将 `-a codex` 换成 `-a claude-code`。安装后重新打开会话
 
 身份一致性需要逐图检查，生成模型可能仍会改脸、漏部件或画错手。模板里的“保持不变”是约束目标，最终以图像为准；文字太小或部位被挡住时，应标记为无法确认。
 
-工作流整理自上述角色项目，尚未用新角色跑完整生图回归。仓库提供文字流程和模板，不附参考原图、私人照片或原始聊天记录。
+工作流整理自上述角色项目，尚未用新角色跑完整生图回归。仓库附有用户选择公开的动漫参考与 AI 生成示例，不附私人照片或原始聊天记录。图片保留原文件，与文字流程的授权范围分开，见[图片说明](../../examples/anime-to-real/ASSETS.md)。
 
 [返回 meow-skills](../../README.md) · [MIT License](../../LICENSE)

@@ -20,6 +20,12 @@ Claude Code 可以使用 `-a claude-code`。手动安装时，将整个技能文
 
 ## 二次元人物转真人
 
+| 动漫服装参考 · 星宫莓 | AI 真人化 · 极光之吻 v2 |
+| --- | --- |
+| ![星宫莓极光之吻动漫服装参考](examples/anime-to-real/ichigo-aurora-anime.jpg) | ![星宫莓极光之吻AI真人化v2](examples/anime-to-real/ichigo-aurora-v2-generated.png) |
+
+[查看动漫与生成图对照、角色设定表和迭代过程](examples/anime-to-real/README.md) · [图片来源说明](examples/anime-to-real/ASSETS.md)
+
 做星宫莓的真人版时，我已经有了满意的脸和角色设定表，但扩成全身后，旧衣服里的红格纹、大红结还是混进了极光之吻。下一轮除了修手指，还得逐件清掉混装，再给裙子结构和花瓣特效分别找参考。
 
 我把这段过程，以及紫翠兰、美月的定脸和设定表尝试，整理成了 [meow-anime-to-real](skills/meow-anime-to-real)。它会先确定每张参考图管什么：真人图管身份，动漫卡管衣服，封面管氛围；再从现有素材继续做到成片。

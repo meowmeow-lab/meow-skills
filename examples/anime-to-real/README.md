@@ -34,11 +34,7 @@ v2 的任务包括修手、提高遮盖、外扩留白和清理红格纹。它�
 | --- | --- | --- |
 | ![美月动漫参考](mizuki-stage-anime.webp) | ![美月AI舞台衣着设定表](mizuki-stage-sheet-generated.png) | ![美月AI简化衣着设定表](mizuki-clean-sheet-generated.png) |
 
-这两张表来自不同轮次，记录衣着和配件调整，不宣称各轮面孔像素级相同。后续还做了中性背景的半身参考：
-
-![美月AI半身参考](mizuki-portrait-generated.png)
-
-## 紫翠兰 · 真人近景与全身扩展
+## 紫吹兰 · 真人近景与全身扩展
 
 | AI 真人近景 | AI 全身舞台图 |
 | --- | --- |

@@ -1,28 +1,15 @@
-# Synthetic fixtures — no real listings
+# 示例与作品
 
-Every `id` here is fake (`9990000000xxx`). The titles, sellers and descriptions
-are written to exercise specific rules, not copied from the platform. If you
-harvest real listings for your own testing, keep them out of the repo — they
-contain other people's personal data (see `.gitignore`).
+## 图片展示
 
-Run:
+[二次元人物转真人](anime-to-real/README.md)：动漫参考、AI 人物近景、角色设定表、换装和修正版本。
 
-```bash
-python3 skills/meow-xianyu-deal-hunter/scripts/dealfilter.py examples/listings.json
-```
+| 动漫参考 | AI 生成图 |
+| --- | --- |
+| ![星宫莓动漫服装参考](anime-to-real/ichigo-aurora-anime.jpg) | ![星宫莓AI真人化](anime-to-real/ichigo-aurora-v2-generated.png) |
 
-Compare against `expected-output.txt`. If a rule changes in
-`skills/meow-xianyu-deal-hunter/references/pricing.md` and `conditions.md`, update both this fixture and the expected output in the same
-commit — the diff is the review of the rule change.
+## 开发测试
 
-| # | Exercises |
-|---|---|
-| 1 | swatched + first-hand proof → pass, price in band |
-| 2 | sealed + "friend's gift" + stock images → proof gate |
-| 3 | 95% used + inspection marker → pass |
-| 4 | three red flags + used without inspection → drop |
-| 5 | typo counterfeit (花枝晓) + no proof → drop |
-| 6 | UD single, sealed, flagship order, expiry 2027 → pass |
-| 7 | rental keywords → drop |
-| 8 | 95% used, receipt only → fails the inspection gate |
-| 9 | pan-hit condition + description-only inspection claim → drop |
+`listings.json` 与 `expected-output.txt` 是闲鱼筛选器的虚构测试数据，不是真实商品，也不是图片展示素材。运行方法见[闲鱼离线测试](../docs/xianyu-testing.md)。
+
+[返回仓库首页](../README.md)

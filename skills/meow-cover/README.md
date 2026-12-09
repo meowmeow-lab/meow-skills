@@ -20,9 +20,10 @@ npx skills add meowmeow-lab/meow-skills --skill meow-cover -a codex -a claude-co
 
 需要 Python 3.10 或更新版本。准备透明底人物 PNG、视频截图、中文标题字体和拉丁斜体字体。模板的原版字形可从 [JasonHandwriting](https://github.com/jasonhandwriting/JasonHandwriting) 和 [Instrument Serif](https://github.com/google/fonts/tree/main/ofl/instrumentserif) 获取。字体文件由使用者准备。
 
-从仓库根目录在 Windows PowerShell 运行：
+在 Windows PowerShell 中，先进入本技能目录，再安装依赖：
 
 ```powershell
+cd skills/meow-cover
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```

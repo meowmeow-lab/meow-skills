@@ -2,31 +2,13 @@
 
 从一张二次元人物图开始，确定她的真人长相，再做角色设定表、换装和完整摄影成片。
 
-做星宫莓的极光之吻时，我碰到的问题很具体：真人脸已经定好了，衣服却混进了另一套造型的红格纹；拉成全身后要修手，放大裙子还得重新核对层次。这套 Skill 把参考图分工、身份复用和逐轮修正写了下来。
+## 作品对照
 
-## 动漫参考与生成图
-
-### 星宫莓 · 极光之吻
-
-| 动漫服装参考 | AI 真人化 v2 |
+| 动漫服装参考 | AI 真人化 · 极光之吻 v2 |
 | --- | --- |
-| ![极光之吻动漫服装参考](../../examples/anime-to-real/ichigo-aurora-anime.jpg) | ![极光之吻AI真人化v2](../../examples/anime-to-real/ichigo-aurora-v2-generated.png) |
+| ![极光之吻动漫参考](../../examples/anime-to-real/ichigo-aurora-anime.jpg) | ![极光之吻AI生成图](../../examples/anime-to-real/ichigo-aurora-v2-generated.png) |
 
-### 星宫莓 · 校服换装
-
-| 动漫校服参考 | 同一角色的 AI 换装图 |
-| --- | --- |
-| ![星宫莓动漫校服参考](../../examples/anime-to-real/ichigo-school-anime.jpg) | ![星宫莓AI真人校服图](../../examples/anime-to-real/ichigo-school-generated.png) |
-
-### 美月 · 真人角色设定表
-
-| 动漫角色参考 | AI 真人设定表 |
-| --- | --- |
-| ![美月动漫角色参考](../../examples/anime-to-real/mizuki-stage-anime.webp) | ![美月AI真人角色设定表](../../examples/anime-to-real/mizuki-clean-sheet-generated.png) |
-
-美月这组展示角色特征向真人设定表的转换，参考衣着按后续需求简化，并非同一套舞台服的逐件复刻。以上都是项目已有输出，保留其实际状态，不代表所有服装和手部细节已经修正完成。
-
-[完整图片与近景、设定表、v1 / v2 过程](../../examples/anime-to-real/README.md) · [图片来源与使用说明](../../examples/anime-to-real/ASSETS.md)
+[完整图库](../../examples/anime-to-real/README.md)包含校服换装、角色设定表、近景与迭代版本。图片是项目实际输出，仍可能有待修正的细节。[图片来源](../../examples/anime-to-real/ASSETS.md)
 
 ## 一次成片任务怎么交给它
 
@@ -43,8 +25,6 @@
 完整保留头饰、双手和双脚，画面四周留出空间。
 生成后对照检查身份、手指、服装结构和构图，指出仍需修正的地方。
 ```
-
-这是一段调用示例。实际项目中，极光之吻经历了全身初稿、手部与配色等修正、再按服装卡重建并添加花瓣的多轮处理。[查看案例过程](references/project-lessons.md)
 
 ## 从哪里开始
 
@@ -108,7 +88,7 @@ Claude Code 将 `-a codex` 换成 `-a claude-code`。安装后重新打开会话
 | [identity.md](references/identity.md) | 描述卡、真人定脸、全身参考和多视图设定表 |
 | [prompts.md](references/prompts.md) | 成片、换装、局部修正及版本记录模板 |
 | [gotchas.md](references/gotchas.md) | 画风泄漏、旧装残留、手指、领口、留白等问题 |
-| [project-lessons.md](references/project-lessons.md) | 星宫莓、紫翠兰与美月的实际迭代路径和复盘 |
+| [project-lessons.md](references/project-lessons.md) | 星宫莓、紫吹兰与美月的实际迭代路径和复盘 |
 
 身份一致性需要逐图检查，生成模型可能仍会改脸、漏部件或画错手。模板里的“保持不变”是约束目标，最终以图像为准；文字太小或部位被挡住时，应标记为无法确认。
 
